@@ -37,7 +37,7 @@ A fun and interactive Snake Game built using **HTML, CSS, and JavaScript** with 
 ---
 
 ## 🌐 Live Demo
-_(GitHub Pages link will be added here)_
+https://ashutoshiru.github.io/Snake-Game/
 
 ---
 
